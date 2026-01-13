@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Windows XP Replica</title>
+<style>
+body {
+  margin: 0;
+  font-family: Tahoma, sans-serif;
+  background: url("https://upload.wikimedia.org/wikipedia/en/2/27/Bliss_%28Windows_XP%29.png") no-repeat center center fixed;
+  background-size: cover;
+}
+
+.desktop-icon {
+  width: 80px;
+  text-align: center;
+  color: white;
+  margin: 20px;
+  cursor: pointer;
+}
+
+.desktop {
+  padding: 20px;
+}
+
+.taskbar {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  height: 40px;
+  background: linear-gradient(#245edb, #3a6ea5);
+  display: flex;
+  align-items: center;
+}
+
+.start {
+  background: linear-gradient(#3cb043, #2e8b57);
+  color: white;
+  padding: 5px 15px;
+  border-radius: 6px;
+  margin-left: 10px;
+  font-weight: bold;
+}
+
+.window {
+  position: absolute;
+  top: 100px;
+  left: 100px;
+  width: 500px;
+  height: 350px;
+  background: #ece9d8;
+  border: 2px solid #245edb;
+  display: none;
+}
+
+.titlebar {
+  background: linear-gradient(#245edb, #3a6ea5);
+  color: white;
+  padding: 5px;
+  font-size: 14px;
+}
+
+.content {
+  padding: 10px;
+}
+</style>
+</head>
+<body>
+
+<div class="desktop">
+  <div class="desktop-icon" onclick="openWindow('browser')">🌐<br>Internet</div>
+  <div class="desktop-icon" onclick="openWindow('games')">🎮<br>Games</div>
+</div>
+
+<div class="window" id="browser">
+  <div class="titlebar">Internet Explorer</div>
+  <div class="content">
+    <iframe src="https://example.com" width="100%" height="250"></iframe>
+  </div>
+</div>
+
+<div class="window" id="games">
+  <div class="titlebar">Games</div>
+  <div class="content">
+    <ul>
+      <li><a href="https://minesweeperonline.com" target="_blank">Minesweeper</a></li>
+      <li><a href="https://solitaireonline.com" target="_blank">Solitaire</a></li>
+      <li><a href="https://pinballarcade.org" target="_blank">Pinball</a></li>
+    </ul>
+  </div>
+</div>
+
+<div class="taskbar">
+  <div class="start">Start</div>
+</div>
+
+<script>
+function openWindow(id) {
+  document.getElementById(id).style.display = "block";
+}
+</script>
+
+</body>
+</html>
